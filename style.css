@@ -1,0 +1,16 @@
+.hero {
+  background: #dbeafe;
+  padding-inline: 16px;
+}
+
+.event-card h3 {
+  font-size: 20px;
+}
+
+.event-card {
+  transition: transform .2s;
+}
+
+.event-card:hover {
+  transform: translateY(-10px);
+}
