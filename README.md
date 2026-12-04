@@ -24,6 +24,10 @@ HTML, CSS, JavaScript, Bootstrap, GitHub Pages
 - script.js - интерактив
 - logo.svg - логотип
 
+## Скриншот сайта
+
+![Главная страница](screenshot.png)
+
 ## Запуск
 
 Открыть index.html в браузере. Для загрузки Bootstrap нужен интернет.
